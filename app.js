@@ -4,6 +4,7 @@ const elements = {
   countHard: document.getElementById("countHard"),
   countMedium: document.getElementById("countMedium"),
   countHighschool: document.getElementById("countHighschool"),
+  countHighfreq: document.getElementById("countHighfreq"),
   countAll: document.getElementById("countAll"),
   shuffleToggle: document.getElementById("shuffleToggle"),
   speakButton: document.getElementById("speakButton"),
@@ -31,6 +32,7 @@ const elements = {
 };
 
 const levelLabels = {
+  highfreq: "高三高频",
   hard: "高难",
   medium: "较难",
   highschool: "高中易错",
@@ -41,7 +43,7 @@ const speech = window.speechSynthesis || null;
 let englishVoices = [];
 
 const state = {
-  mode: "hard",
+  mode: "highfreq",
   shuffle: true,
   deck: [],
   index: 0,
@@ -52,8 +54,8 @@ const state = {
 
 function readSettings() {
   try {
-    const saved = JSON.parse(localStorage.getItem("cet4-card-settings") || "{}");
-    if (["hard", "medium", "highschool", "all"].includes(saved.mode)) state.mode = saved.mode;
+    const saved = JSON.parse(localStorage.getItem("cet4-card-settings-v2") || "{}");
+    if (["highfreq", "hard", "medium", "highschool", "all"].includes(saved.mode)) state.mode = saved.mode;
     if (typeof saved.shuffle === "boolean") state.shuffle = saved.shuffle;
   } catch (error) {
     // Local settings are optional; the study flow still works without storage access.
@@ -63,7 +65,7 @@ function readSettings() {
 function saveSettings() {
   try {
     localStorage.setItem(
-      "cet4-card-settings",
+      "cet4-card-settings-v2",
       JSON.stringify({ mode: state.mode, shuffle: state.shuffle })
     );
   } catch (error) {
@@ -81,10 +83,15 @@ function shuffle(items) {
 }
 
 function getWordsForMode(mode) {
+  if (mode === "highfreq") {
+    return words
+      .filter((item) => item.level === "高三高频")
+      .sort((a, b) => (a.rank ?? 999999) - (b.rank ?? 999999));
+  }
   if (mode === "hard") return words.filter((item) => item.level === "高难");
   if (mode === "medium") return words.filter((item) => item.level === "较难");
   if (mode === "highschool") return words.filter((item) => item.level === "高中易错");
-  return [...words];
+  return [...words].sort((a, b) => a.id - b.id);
 }
 
 function buildDeck() {
@@ -96,7 +103,7 @@ function buildDeck() {
 }
 
 function setMode(mode) {
-  if (state.animating || !["hard", "medium", "highschool", "all"].includes(mode)) return;
+  if (state.animating || !["highfreq", "hard", "medium", "highschool", "all"].includes(mode)) return;
   state.mode = mode;
   saveSettings();
   elements.modeButtons.forEach((button) => {
@@ -162,6 +169,7 @@ function speakCurrent() {
 }
 
 function updateModeCounts() {
+  elements.countHighfreq.textContent = String(words.filter((item) => item.level === "高三高频").length);
   elements.countHard.textContent = String(words.filter((item) => item.level === "高难").length);
   elements.countMedium.textContent = String(words.filter((item) => item.level === "较难").length);
   elements.countHighschool.textContent = String(words.filter((item) => item.level === "高中易错").length);
@@ -191,6 +199,7 @@ function render({ animate = false } = {}) {
     elements.levelBadge.textContent = current.level;
     elements.levelBadge.classList.toggle("is-medium", current.level === "较难");
     elements.levelBadge.classList.toggle("is-highschool", current.level === "高中易错");
+    elements.levelBadge.classList.toggle("is-highfreq", current.level === "高三高频");
     elements.progressText.textContent = `${state.index + 1} / ${state.deck.length}`;
     elements.progressFill.style.width = `${((state.index + 1) / state.deck.length) * 100}%`;
     elements.cardNumber.textContent = formatNumber(state.index + 1);

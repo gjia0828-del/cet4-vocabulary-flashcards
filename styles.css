@@ -282,6 +282,11 @@ button {
   color: #946329;
 }
 
+.level-badge.is-highfreq {
+  background: #e8eef5;
+  color: #315a7d;
+}
+
 .speak-button {
   display: inline-flex;
   align-items: center;
@@ -743,6 +748,10 @@ kbd {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     width: 100%;
+  }
+
+  .mode-tab[data-mode="all"] {
+    grid-column: span 2;
   }
 
   .mode-tab {

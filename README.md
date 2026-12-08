@@ -4,10 +4,11 @@ A single-page vocabulary review app for CET-4 words.
 
 ## Modes
 
+- 高三高频: 892 high-frequency CET-4 words outside the primary/junior and standard high-school vocabulary lists
 - 高难: 67 difficult words
 - 较难: 45 medium-difficulty words
 - 高中易错: 134 high-school words that are less common and more likely to be forgotten or confused
-- 全部: all 246 words above
+- 全部: all 1,138 words above
 
 ## Pronunciation
 

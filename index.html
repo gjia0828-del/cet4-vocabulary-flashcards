@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f4f1e8" />
     <title>四级生词闪卡</title>
-    <link rel="stylesheet" href="styles.css?v=20261208-3" />
+    <link rel="stylesheet" href="styles.css?v=20261208-4" />
   </head>
   <body>
     <div class="page-glow page-glow-left" aria-hidden="true"></div>
@@ -26,7 +26,11 @@
       <main>
         <section class="control-bar" aria-label="词库与顺序设置">
           <div class="mode-tabs" role="tablist" aria-label="选择词汇难度">
-            <button class="mode-tab is-active" type="button" data-mode="hard" role="tab" aria-selected="true">
+            <button class="mode-tab is-active" type="button" data-mode="highfreq" role="tab" aria-selected="true">
+              <span>高三高频</span>
+              <b id="countHighfreq">0</b>
+            </button>
+            <button class="mode-tab" type="button" data-mode="hard" role="tab" aria-selected="false">
               <span>高难</span>
               <b id="countHard">0</b>
             </button>
@@ -125,7 +129,7 @@
       </main>
     </div>
 
-    <script src="words.js?v=20261208-3"></script>
-    <script src="app.js?v=20261208-3"></script>
+    <script src="words.js?v=20261208-4"></script>
+    <script src="app.js?v=20261208-4"></script>
   </body>
 </html>

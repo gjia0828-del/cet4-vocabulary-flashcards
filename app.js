@@ -1,0 +1,299 @@
+const words = Array.isArray(window.CET4_WORDS) ? window.CET4_WORDS : [];
+
+const elements = {
+  countHard: document.getElementById("countHard"),
+  countMedium: document.getElementById("countMedium"),
+  countHighschool: document.getElementById("countHighschool"),
+  countAll: document.getElementById("countAll"),
+  shuffleToggle: document.getElementById("shuffleToggle"),
+  studyPanel: document.getElementById("studyPanel"),
+  completionPanel: document.getElementById("completionPanel"),
+  completionText: document.getElementById("completionText"),
+  levelBadge: document.getElementById("levelBadge"),
+  progressText: document.getElementById("progressText"),
+  progressFill: document.getElementById("progressFill"),
+  card: document.getElementById("studyCard"),
+  cardPrompt: document.getElementById("cardPrompt"),
+  cardNumber: document.getElementById("cardNumber"),
+  cardHint: document.getElementById("cardHint"),
+  word: document.getElementById("wordText"),
+  phonetic: document.getElementById("phoneticText"),
+  answerArea: document.getElementById("answerArea"),
+  pos: document.getElementById("posText"),
+  definition: document.getElementById("definitionText"),
+  prevButton: document.getElementById("prevButton"),
+  primaryButton: document.getElementById("primaryButton"),
+  restartButton: document.getElementById("restartButton"),
+  againButton: document.getElementById("againButton"),
+  modeButtons: Array.from(document.querySelectorAll(".mode-tab")),
+};
+
+const levelLabels = {
+  hard: "高难",
+  medium: "较难",
+  highschool: "高中易忘",
+  all: "全部",
+};
+
+const state = {
+  mode: "hard",
+  shuffle: true,
+  deck: [],
+  index: 0,
+  revealed: false,
+  completed: false,
+  animating: false,
+};
+
+function readSettings() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("cet4-card-settings") || "{}");
+    if (["hard", "medium", "highschool", "all"].includes(saved.mode)) state.mode = saved.mode;
+    if (typeof saved.shuffle === "boolean") state.shuffle = saved.shuffle;
+  } catch (error) {
+    // Local settings are optional; the study flow still works without storage access.
+  }
+}
+
+function saveSettings() {
+  try {
+    localStorage.setItem(
+      "cet4-card-settings",
+      JSON.stringify({ mode: state.mode, shuffle: state.shuffle })
+    );
+  } catch (error) {
+    // Ignore storage restrictions when the page is opened directly from disk.
+  }
+}
+
+function shuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function getWordsForMode(mode) {
+  if (mode === "hard") return words.filter((item) => item.level === "高难");
+  if (mode === "medium") return words.filter((item) => item.level === "较难");
+  if (mode === "highschool") return words.filter((item) => item.level === "高中易忘");
+  return [...words];
+}
+
+function buildDeck() {
+  const filtered = getWordsForMode(state.mode);
+  state.deck = state.shuffle ? shuffle(filtered) : filtered;
+  state.index = 0;
+  state.revealed = false;
+  state.completed = false;
+}
+
+function setMode(mode) {
+  if (state.animating || !["hard", "medium", "highschool", "all"].includes(mode)) return;
+  state.mode = mode;
+  saveSettings();
+  elements.modeButtons.forEach((button) => {
+    const active = button.dataset.mode === mode;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-selected", String(active));
+  });
+  buildDeck();
+  render({ animate: true });
+}
+
+function formatNumber(value) {
+  return String(value).padStart(2, "0");
+}
+
+function updateModeCounts() {
+  elements.countHard.textContent = String(words.filter((item) => item.level === "高难").length);
+  elements.countMedium.textContent = String(words.filter((item) => item.level === "较难").length);
+  elements.countHighschool.textContent = String(words.filter((item) => item.level === "高中易忘").length);
+  elements.countAll.textContent = String(words.length);
+}
+
+function render({ animate = false } = {}) {
+  if (state.completed) {
+    elements.studyPanel.hidden = true;
+    elements.completionPanel.hidden = false;
+    elements.completionText.textContent = `你已经复习完「${levelLabels[state.mode]}」中的 ${state.deck.length} 个单词。`;
+    return;
+  }
+
+  elements.studyPanel.hidden = false;
+  elements.completionPanel.hidden = true;
+
+  const current = state.deck[state.index];
+  if (!current) return;
+
+  const renderContent = () => {
+    elements.word.textContent = current.word;
+    elements.phonetic.textContent = current.phonetic || "暂无音标";
+    elements.definition.textContent = current.definition;
+    elements.pos.textContent = current.pos || "释义";
+    elements.levelBadge.textContent = current.level;
+    elements.levelBadge.classList.toggle("is-medium", current.level === "较难");
+    elements.levelBadge.classList.toggle("is-highschool", current.level === "高中易忘");
+    elements.progressText.textContent = `${state.index + 1} / ${state.deck.length}`;
+    elements.progressFill.style.width = `${((state.index + 1) / state.deck.length) * 100}%`;
+    elements.cardNumber.textContent = formatNumber(state.index + 1);
+    elements.prevButton.disabled = state.index === 0;
+    elements.card.classList.remove("is-revealed");
+    elements.answerArea.setAttribute("aria-hidden", "true");
+    elements.cardPrompt.textContent = "先回忆中文意思";
+    elements.cardHint.lastChild.textContent = " 点击卡片查看中文";
+    elements.primaryButton.textContent = "查看中文";
+    elements.card.setAttribute("aria-label", `单词 ${current.word}，点击查看中文释义`);
+  };
+
+  if (!animate) {
+    renderContent();
+    return;
+  }
+
+  state.animating = true;
+  elements.card.classList.remove("card-is-entering");
+  elements.card.classList.add("card-is-leaving");
+  window.setTimeout(() => {
+    renderContent();
+    elements.card.classList.remove("card-is-leaving");
+    elements.card.classList.add("card-is-entering");
+    window.setTimeout(() => {
+      elements.card.classList.remove("card-is-entering");
+      state.animating = false;
+    }, 270);
+  }, 170);
+}
+
+function reveal() {
+  if (state.revealed || state.completed) return;
+  state.revealed = true;
+  elements.card.classList.add("is-revealed");
+  elements.answerArea.setAttribute("aria-hidden", "false");
+  elements.cardPrompt.textContent = "答案已揭晓";
+  elements.cardHint.lastChild.textContent = " 点击卡片进入下一个";
+  elements.primaryButton.textContent =
+    state.index === state.deck.length - 1 ? "完成本轮" : "下一个单词";
+  elements.card.setAttribute(
+    "aria-label",
+    `${state.deck[state.index].word}，中文释义：${state.deck[state.index].definition}。点击进入下一个单词`
+  );
+}
+
+function advance() {
+  if (state.animating) return;
+  if (!state.revealed) {
+    reveal();
+    return;
+  }
+
+  if (state.index >= state.deck.length - 1) {
+    state.completed = true;
+    elements.studyPanel.hidden = true;
+    elements.completionPanel.hidden = false;
+    elements.completionText.textContent = `你已经复习完「${levelLabels[state.mode]}」中的 ${state.deck.length} 个单词。`;
+    return;
+  }
+
+  state.index += 1;
+  state.revealed = false;
+  render({ animate: true });
+}
+
+function previous() {
+  if (state.index === 0 || state.animating) return;
+  state.index -= 1;
+  state.revealed = false;
+  render({ animate: true });
+}
+
+function restart() {
+  if (state.animating) return;
+  buildDeck();
+  render({ animate: true });
+}
+
+function setupEvents() {
+  elements.modeButtons.forEach((button) => {
+    button.addEventListener("click", () => setMode(button.dataset.mode));
+  });
+
+  elements.shuffleToggle.addEventListener("change", () => {
+    state.shuffle = elements.shuffleToggle.checked;
+    saveSettings();
+    restart();
+  });
+
+  elements.card.addEventListener("click", advance);
+  elements.primaryButton.addEventListener("click", advance);
+  elements.prevButton.addEventListener("click", previous);
+  elements.restartButton.addEventListener("click", restart);
+  elements.againButton.addEventListener("click", restart);
+
+  elements.card.addEventListener("keydown", (event) => {
+    if (event.key === " " || event.key === "Enter") {
+      event.preventDefault();
+      event.stopPropagation();
+      advance();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.target instanceof HTMLInputElement) return;
+    if (event.target instanceof HTMLButtonElement && (event.key === " " || event.key === "Enter")) return;
+
+    if (event.code === "Space" || event.key === "Enter") {
+      event.preventDefault();
+      advance();
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      previous();
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      advance();
+    } else if (event.key.toLowerCase() === "r") {
+      event.preventDefault();
+      restart();
+    }
+  });
+
+  let touchStartX = null;
+  elements.card.addEventListener(
+    "touchstart",
+    (event) => {
+      touchStartX = event.changedTouches[0]?.clientX ?? null;
+    },
+    { passive: true }
+  );
+
+  elements.card.addEventListener(
+    "touchend",
+    (event) => {
+      if (touchStartX === null) return;
+      const delta = (event.changedTouches[0]?.clientX ?? touchStartX) - touchStartX;
+      touchStartX = null;
+      if (Math.abs(delta) < 55) return;
+      if (delta > 0) previous();
+      else advance();
+    },
+    { passive: true }
+  );
+}
+
+function init() {
+  readSettings();
+  elements.shuffleToggle.checked = state.shuffle;
+  updateModeCounts();
+  elements.modeButtons.forEach((button) => {
+    const active = button.dataset.mode === state.mode;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-selected", String(active));
+  });
+  buildDeck();
+  setupEvents();
+  render();
+}
+
+init();

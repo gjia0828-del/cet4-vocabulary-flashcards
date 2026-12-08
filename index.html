@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1e8" />
+    <title>四级生词闪卡</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left" aria-hidden="true"></div>
+    <div class="page-glow page-glow-right" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">C4</div>
+          <div>
+            <p class="brand-kicker">CET-4 VOCABULARY</p>
+            <h1>四级生词闪卡</h1>
+          </div>
+        </div>
+        <p class="header-note">先回忆，再揭晓</p>
+      </header>
+
+      <main>
+        <section class="control-bar" aria-label="词库与顺序设置">
+          <div class="mode-tabs" role="tablist" aria-label="选择词汇难度">
+            <button class="mode-tab is-active" type="button" data-mode="hard" role="tab" aria-selected="true">
+              <span>高难</span>
+              <b id="countHard">0</b>
+            </button>
+            <button class="mode-tab" type="button" data-mode="medium" role="tab" aria-selected="false">
+              <span>较难</span>
+              <b id="countMedium">0</b>
+            </button>
+            <button class="mode-tab" type="button" data-mode="highschool" role="tab" aria-selected="false">
+              <span>高中易忘</span>
+              <b id="countHighschool">0</b>
+            </button>
+            <button class="mode-tab" type="button" data-mode="all" role="tab" aria-selected="false">
+              <span>全部</span>
+              <b id="countAll">0</b>
+            </button>
+          </div>
+
+          <label class="switch-control">
+            <input id="shuffleToggle" type="checkbox" checked />
+            <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+            <span>随机顺序</span>
+          </label>
+        </section>
+
+        <section id="studyPanel" class="study-panel" aria-label="单词练习">
+          <div class="stage-meta">
+            <span id="levelBadge" class="level-badge">高难</span>
+            <span id="progressText" class="progress-text">1 / 67</span>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <article
+            id="studyCard"
+            class="study-card"
+            role="button"
+            tabindex="0"
+            aria-label="查看当前单词的中文释义"
+          >
+            <div class="card-topline">
+              <span id="cardPrompt">先回忆中文意思</span>
+              <span id="cardNumber">01</span>
+            </div>
+
+            <div class="word-block">
+              <h2 id="wordText">zeal</h2>
+              <p id="phoneticText">/ziːl/</p>
+            </div>
+
+            <div id="answerArea" class="answer-area" aria-hidden="true" aria-live="polite">
+              <div class="answer-heading">
+                <span>中文释义</span>
+                <span id="posText" class="pos-pill">n</span>
+              </div>
+              <p id="definitionText"></p>
+            </div>
+
+            <div id="cardHint" class="card-hint">
+              <span class="hint-dot" aria-hidden="true"></span>
+              点击卡片查看中文
+            </div>
+          </article>
+
+          <div class="action-row">
+            <button id="prevButton" class="secondary-button" type="button">上一个</button>
+            <button id="primaryButton" class="primary-button" type="button">查看中文</button>
+            <button id="restartButton" class="text-button" type="button">重新开始</button>
+          </div>
+        </section>
+
+        <section id="completionPanel" class="completion-panel" hidden aria-live="polite">
+          <div class="completion-mark" aria-hidden="true">✓</div>
+          <p class="completion-kicker">ROUND COMPLETE</p>
+          <h2>本轮完成</h2>
+          <p id="completionText">你已经复习完这组单词。</p>
+          <button id="againButton" class="primary-button" type="button">再学一轮</button>
+        </section>
+
+        <footer class="keyboard-help" aria-label="键盘快捷键">
+          <span><kbd>Space</kbd> 查看 / 下一个</span>
+          <span><kbd>←</kbd><kbd>→</kbd> 切换单词</span>
+          <span><kbd>R</kbd> 重新开始</span>
+        </footer>
+      </main>
+    </div>
+
+    <script src="words.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

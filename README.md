@@ -6,8 +6,12 @@ A single-page vocabulary review app for CET-4 words.
 
 - 高难: 67 difficult words
 - 较难: 45 medium-difficulty words
-- 高中易忘: 102 high-school words that are less common and more likely to be forgotten
-- 全部: all 214 words above
+- 高中易错: 134 high-school words that are less common and more likely to be forgotten or confused
+- 全部: all 246 words above
+
+## Pronunciation
+
+Click the pronunciation button or press `P` to hear the current word with the browser's English speech voice.
 
 ## Usage
 

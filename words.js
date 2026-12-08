@@ -901,7 +901,23 @@ window.CET4_WORDS = [
     "phonetic": "/ˈpʌŋktʃuəl/",
     "pos": "adj",
     "definition": "adj. 准时的，守时的；精确的",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 40,
+    "word": "govern",
+    "phonetic": "/ˈɡʌvərn/",
+    "pos": "vt, vi, n",
+    "definition": "vt. 管理；支配；统治；控制vi. 居支配地位；进行统治n. (Govern)人名；(英)戈文",
+    "level": "高中易错"
+  },
+  {
+    "id": 44,
+    "word": "expectation",
+    "phonetic": "/ˌekspekˈteɪʃn/",
+    "pos": "n",
+    "definition": "n. 期待；预期；指望",
+    "level": "高中易错"
   },
   {
     "id": 48,
@@ -909,7 +925,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɡrædʒuəl/",
     "pos": "adj, n",
     "definition": "adj. 逐渐的；平缓的n. 弥撒升阶圣歌集",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 69,
@@ -917,7 +933,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈkjuːbɪk/",
     "pos": "adj, n",
     "definition": "adj. 立方体的，立方的n. (Cubic)人名；(罗)库比克",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 86,
@@ -925,7 +941,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɡroʊsər/",
     "pos": "n",
     "definition": "n. 杂货店；食品商",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 90,
@@ -933,7 +949,23 @@ window.CET4_WORDS = [
     "phonetic": "/əˈstɑːnɪʃ/",
     "pos": "",
     "definition": "v. （使）惊讶；（使）害怕",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 118,
+    "word": "upwards",
+    "phonetic": "/ˈʌpwərdz/",
+    "pos": "adv",
+    "definition": "adv. 向上；在上部；向上游",
+    "level": "高中易错"
+  },
+  {
+    "id": 128,
+    "word": "refresh",
+    "phonetic": "/rɪˈfreʃ/",
+    "pos": "vt, vi",
+    "definition": "vt. 更新；使……恢复；使……清新；消除……的疲劳vi. 恢复精神；喝饮料，吃点心；补充给养",
+    "level": "高中易错"
   },
   {
     "id": 134,
@@ -941,7 +973,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈreɪdiəm/",
     "pos": "n",
     "definition": "n. [化学] 镭（88号元素符号Ra）",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 141,
@@ -949,7 +981,7 @@ window.CET4_WORDS = [
     "phonetic": "/kənˈsɪst/",
     "pos": "vi",
     "definition": "vi. 由…组成；在于；符合",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 155,
@@ -957,7 +989,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsteɪtsmən/",
     "pos": "n",
     "definition": "n. 政治家；国务活动家",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 251,
+    "word": "friction",
+    "phonetic": "/ˈfrɪkʃn/",
+    "pos": "n",
+    "definition": "n. 摩擦，[力] 摩擦力",
+    "level": "高中易错"
   },
   {
     "id": 261,
@@ -965,7 +1005,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈwaɪdspred/",
     "pos": "adj",
     "definition": "adj. 普遍的，广泛的；分布广的",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 275,
+    "word": "basin",
+    "phonetic": "/ˈbeɪsn/",
+    "pos": "n",
+    "definition": "n. 水池；流域；盆地；盆n. (Basin)人名；(俄)巴辛；(法)巴赞",
+    "level": "高中易错"
   },
   {
     "id": 286,
@@ -973,7 +1021,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈstuːərdəs/",
     "pos": "n",
     "definition": "n. 女管家；女干事；女服务员",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 310,
@@ -981,7 +1029,7 @@ window.CET4_WORDS = [
     "phonetic": "/əˈbʌndənt/",
     "pos": "adj",
     "definition": "adj. 丰富的；充裕的；盛产的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 330,
@@ -989,7 +1037,15 @@ window.CET4_WORDS = [
     "phonetic": "/rɪˈkwaɪərmənt/",
     "pos": "n",
     "definition": "n. 要求；必要条件；必需品",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 355,
+    "word": "physicist",
+    "phonetic": "/ˈfɪzɪsɪst/",
+    "pos": "n",
+    "definition": "n. 物理学家；唯物论者",
+    "level": "高中易错"
   },
   {
     "id": 359,
@@ -997,7 +1053,7 @@ window.CET4_WORDS = [
     "phonetic": "/taɪˈfuːn/",
     "pos": "n",
     "definition": "n. [气象] 台风",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 431,
@@ -1005,7 +1061,7 @@ window.CET4_WORDS = [
     "phonetic": "/dɪkˈteɪʃn/",
     "pos": "n",
     "definition": "n. 听写；口述；命令",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 456,
@@ -1013,7 +1069,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈevɪdənt/",
     "pos": "adj",
     "definition": "adj. 明显的；明白的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 479,
@@ -1021,7 +1077,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈhɪlsaɪd/",
     "pos": "n",
     "definition": "n. 山坡，山腹；山腰",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 493,
@@ -1029,7 +1085,15 @@ window.CET4_WORDS = [
     "phonetic": "/ɪnˈʃʊr/",
     "pos": "vt, vi",
     "definition": "vt. 给……保险；北美确保，保证vi. 投保；北美确保",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 575,
+    "word": "sob",
+    "phonetic": "/sɑːb/",
+    "pos": "vi, vt, n",
+    "definition": "vi. 啜泣，呜咽；（风等）发出呜咽声vt. 哭诉，啜泣n. 啜泣，呜咽",
+    "level": "高中易错"
   },
   {
     "id": 595,
@@ -1037,7 +1101,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌlaʊdˈspiːkər/",
     "pos": "n",
     "definition": "n. 喇叭，扬声器；扩音器",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 669,
@@ -1045,7 +1109,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈmiːtər/",
     "pos": "n",
     "definition": "n. 米；公尺；韵律n. (Metre)人名；(英)米特",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 764,
@@ -1053,7 +1117,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈpoʊstɪdʒ/",
     "pos": "n",
     "definition": "n. 邮资，邮费",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 777,
@@ -1061,7 +1125,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsɜːrkjəleɪt/",
     "pos": "vi, vt",
     "definition": "vi. 传播，流传；循环；流通vt. 使循环；使流通；使传播",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 788,
@@ -1069,7 +1133,7 @@ window.CET4_WORDS = [
     "phonetic": "/dʒɪmˈneɪziəm/",
     "pos": "n",
     "definition": "n. 体育馆；健身房",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 897,
@@ -1077,7 +1141,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈtɔːrtəs/",
     "pos": "n",
     "definition": "n. 龟，[脊椎] 乌龟（等于testudo）；迟缓的人",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 922,
@@ -1085,7 +1149,7 @@ window.CET4_WORDS = [
     "phonetic": "/rɪˈstrɪkʃn/",
     "pos": "n",
     "definition": "n. 限制；约束；束缚",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 950,
@@ -1093,7 +1157,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈʃɑːrpən/",
     "pos": "vt, vi",
     "definition": "vt. 削尖；磨快；使敏捷；加重vi. 尖锐；变锋利",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 986,
@@ -1101,7 +1165,31 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɑːpʃənl/",
     "pos": "adj",
     "definition": "adj. 可选择的，随意的",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 1021,
+    "word": "cassette",
+    "phonetic": "/kəˈset/",
+    "pos": "n",
+    "definition": "n. 卡带；盒式磁带",
+    "level": "高中易错"
+  },
+  {
+    "id": 1076,
+    "word": "export",
+    "phonetic": "/ˈekspɔːrt/",
+    "pos": "n, vi, vt",
+    "definition": "n. 输出，出口；出口商品vi. 输出物资vt. 输出，出口",
+    "level": "高中易错"
+  },
+  {
+    "id": 1091,
+    "word": "rigid",
+    "phonetic": "/ˈrɪdʒɪd/",
+    "pos": "adj",
+    "definition": "adj. 严格的；僵硬的，死板的；坚硬的；精确的",
+    "level": "高中易错"
   },
   {
     "id": 1117,
@@ -1109,7 +1197,23 @@ window.CET4_WORDS = [
     "phonetic": "/ˌkɑːmprɪˈhenʃn/",
     "pos": "n",
     "definition": "n. 理解；包含",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 1147,
+    "word": "afterward",
+    "phonetic": "/ˈæftərwərd/",
+    "pos": "adv",
+    "definition": "adv. 以后，后来",
+    "level": "高中易错"
+  },
+  {
+    "id": 1152,
+    "word": "harmful",
+    "phonetic": "/ˈhɑːrmfl/",
+    "pos": "adj",
+    "definition": "adj. 有害的；能造成损害的",
+    "level": "高中易错"
   },
   {
     "id": 1163,
@@ -1117,7 +1221,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈdaɪəɡræm/",
     "pos": "n, vt",
     "definition": "n. 图表；图解vt. 用图解法表示",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1176,
@@ -1125,7 +1229,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌkɔːrəˈspɑːnd/",
     "pos": "vi",
     "definition": "vi. 符合，一致；相应；通信",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1197,
@@ -1133,7 +1237,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈfreɪmwɜːrk/",
     "pos": "n",
     "definition": "n. 框架，骨架；结构，构架",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1328,
@@ -1141,7 +1245,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɡræm/",
     "pos": "n",
     "definition": "(英)赖特n. 克n. (Gramme)人名；(法)格拉姆",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1345,
@@ -1149,7 +1253,7 @@ window.CET4_WORDS = [
     "phonetic": "/smɑːɡ/",
     "pos": "n",
     "definition": "n. 烟雾",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1376,
@@ -1157,7 +1261,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsɪmplɪfaɪ/",
     "pos": "vt",
     "definition": "vt. 简化；使单纯；使简易",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 1390,
+    "word": "tram",
+    "phonetic": "/træm/",
+    "pos": "n, vt, vi",
+    "definition": "n. 电车轨道；煤车vt. 用煤车运载vi. 乘电车",
+    "level": "高中易错"
   },
   {
     "id": 1416,
@@ -1165,7 +1277,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈdaʊnwərd/",
     "pos": "adj, adv",
     "definition": "adj. 向下的，下降的adv. 向下",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1435,
@@ -1173,7 +1285,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɪdiəm/",
     "pos": "n",
     "definition": "n. 成语，习语；土话",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1483,
@@ -1181,7 +1293,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌʌndərˈlaɪn/",
     "pos": "vt, n",
     "definition": "vt. 强调；在…下面划线；预告n. 下划线；下期节目预告",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1574,
@@ -1189,7 +1301,15 @@ window.CET4_WORDS = [
     "phonetic": "/əˌkɑːməˈdeɪʃn/",
     "pos": "n",
     "definition": "n. 住处，膳宿；调节；和解；预订铺位",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 1807,
+    "word": "midday",
+    "phonetic": "/ˌmɪdˈdeɪ/",
+    "pos": "n, adj",
+    "definition": "n. 中午；正午adj. 正午的",
+    "level": "高中易错"
   },
   {
     "id": 1838,
@@ -1197,7 +1317,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɡræf/",
     "pos": "n, vt",
     "definition": "n. 图表；曲线图vt. 用曲线图表示n. (Graph)人名；(英)格拉夫",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1870,
@@ -1205,7 +1325,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌnæʃəˈnæləti/",
     "pos": "n",
     "definition": "n. 国籍，国家；民族；部落",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1945,
@@ -1213,7 +1333,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɡælən/",
     "pos": "n",
     "definition": "n. 加仑（容量单位）n. (Gallon)人名；(法、意、瑞典)加隆",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1949,
@@ -1221,7 +1341,7 @@ window.CET4_WORDS = [
     "phonetic": "/əˈkjuːmjəleɪt/",
     "pos": "vi, vt",
     "definition": "vi. 累积；积聚vt. 积攒",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 1972,
@@ -1229,7 +1349,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈdaɪəlɔːɡ/",
     "pos": "n",
     "definition": "n. 对话；会话",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 1990,
+    "word": "stocking",
+    "phonetic": "/ˈstɑːkɪŋ/",
+    "pos": "n",
+    "definition": "n.长袜",
+    "level": "高中易错"
   },
   {
     "id": 2079,
@@ -1237,7 +1365,7 @@ window.CET4_WORDS = [
     "phonetic": "/dɪsˈkɜːrɪdʒ/",
     "pos": "vt",
     "definition": "vt. 阻止；使气馁",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2084,
@@ -1245,7 +1373,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌoʊʃiˈɑːniə/",
     "pos": "n",
     "definition": "n. 大洋洲",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2184,
@@ -1253,7 +1381,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈaʊtwərd/",
     "pos": "adj, adv, n",
     "definition": "adj. 向外的；外面的；公开的；外服的；肉体的adv. 向外（等于outwards）；在外；显而易见地n. 外表；外面；物质世界",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2207,
@@ -1261,7 +1389,7 @@ window.CET4_WORDS = [
     "phonetic": "/ʌnˈwɪlɪŋ/",
     "pos": "adj",
     "definition": "adj. 不愿意的；不情愿的；勉强的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2219,
@@ -1269,7 +1397,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈwʊlən/",
     "pos": "adj, n",
     "definition": "adj. 羊毛制的；毛纺织业的n. 毛织品n. (Woollen) （美、英、德）伍伦（人名）",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2232,
@@ -1277,7 +1405,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈnaɪlɑːn/",
     "pos": "n",
     "definition": "n. 尼龙，[纺] 聚酰胺纤维；尼龙袜",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2234,
@@ -1285,7 +1413,15 @@ window.CET4_WORDS = [
     "phonetic": "/pəˈluːt/",
     "pos": "vt",
     "definition": "vt. 污染；玷污；败坏",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 2241,
+    "word": "socialism",
+    "phonetic": "/ˈsoʊʃəlɪzəm/",
+    "pos": "n",
+    "definition": "n. 社会主义",
+    "level": "高中易错"
   },
   {
     "id": 2334,
@@ -1293,7 +1429,7 @@ window.CET4_WORDS = [
     "phonetic": "/əˈteɪn/",
     "pos": "vt, vi, n",
     "definition": "vt. 达到，实现；获得；到达vi. 达到；获得；到达n. 成就",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2353,
@@ -1301,7 +1437,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈtaɪmteɪbl/",
     "pos": "n",
     "definition": "n. 时间表；时刻表；课程表",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2370,
@@ -1309,7 +1445,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈmʌtn/",
     "pos": "n",
     "definition": "n. 羊肉",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2377,
@@ -1317,7 +1453,7 @@ window.CET4_WORDS = [
     "phonetic": "/əˈrɪθmətɪk/",
     "pos": "n",
     "definition": "n. 算术，算法；数字",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2393,
@@ -1325,7 +1461,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈænəlaɪz/",
     "pos": "vt",
     "definition": "vt. 分析；分解；细察",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2395,
@@ -1333,7 +1469,23 @@ window.CET4_WORDS = [
     "phonetic": "/ˈtaɪpɪst/",
     "pos": "n",
     "definition": "n. 打字员，打字者",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 2500,
+    "word": "voluntary",
+    "phonetic": "/ˈvɑːlənteri/",
+    "pos": "adj, n",
+    "definition": "adj. 自愿的；志愿的；自发的；故意的n. 志愿者；自愿行动",
+    "level": "高中易错"
+  },
+  {
+    "id": 2525,
+    "word": "distinguish",
+    "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+    "pos": "vt, vi",
+    "definition": "vt. 区分；辨别；使杰出，使表现突出vi. 区别，区分；辨别",
+    "level": "高中易错"
   },
   {
     "id": 2555,
@@ -1341,7 +1493,15 @@ window.CET4_WORDS = [
     "phonetic": "/kənˌɡrætʃuˈleɪʃn/",
     "pos": "n",
     "definition": "n. 祝贺；贺辞",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 2565,
+    "word": "component",
+    "phonetic": "/kəmˈpoʊnənt/",
+    "pos": "n, adj",
+    "definition": "n. 组成部分；成分；组件，元件adj. 组成的；构成的",
+    "level": "高中易错"
   },
   {
     "id": 2642,
@@ -1349,7 +1509,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈlævətɔːri/",
     "pos": "n",
     "definition": "n. 厕所，盥洗室",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2670,
@@ -1357,7 +1517,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈskɪlfl/",
     "pos": "adj",
     "definition": "adj. 熟练的；巧妙的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2728,
@@ -1365,7 +1525,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈklæsɪfaɪ/",
     "pos": "vt",
     "definition": "vt. 分类；分等",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2753,
@@ -1373,7 +1533,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈraɪpən/",
     "pos": "vt, vi",
     "definition": "vt. 使成熟vi. 成熟",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 2846,
+    "word": "catalog",
+    "phonetic": "/ˈkætəlɔːɡ/",
+    "pos": "n, vt, vi",
+    "definition": "n. [图情][计] 目录；登记vt. 登记；为…编目录vi. 编目录；按确定价格收入目录（等于catalogue）",
+    "level": "高中易错"
   },
   {
     "id": 2905,
@@ -1381,7 +1549,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈʃɔːrtkʌmɪŋ/",
     "pos": "n",
     "definition": "n. 缺点；短处",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 2908,
@@ -1389,7 +1557,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈmaʊθfʊl/",
     "pos": "n",
     "definition": "n. 一口，满口",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3100,
@@ -1397,7 +1565,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈkɪləɡræm/",
     "pos": "n",
     "definition": "n. 公斤；千克",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3110,
@@ -1405,7 +1573,15 @@ window.CET4_WORDS = [
     "phonetic": "/prəˈhɪbɪt,proʊˈhɪbɪt/",
     "pos": "vt",
     "definition": "vt. 阻止，禁止",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 3154,
+    "word": "instruct",
+    "phonetic": "/ɪnˈstrʌkt/",
+    "pos": "vt",
+    "definition": "vt. 指导；通知；命令；教授",
+    "level": "高中易错"
   },
   {
     "id": 3166,
@@ -1413,7 +1589,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsaɪtsiːɪŋ/",
     "pos": "n, adj",
     "definition": "n. 观光；游览adj. 观光的；游览的v. 观光（sightsee的ing形式）；游览",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3191,
@@ -1421,7 +1597,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈaʊtwərdz/",
     "pos": "adv",
     "definition": "adv. 向外地",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 3210,
+    "word": "preference",
+    "phonetic": "/ˈprefrəns/",
+    "pos": "n",
+    "definition": "n. 偏爱，倾向；优先权",
+    "level": "高中易错"
   },
   {
     "id": 3245,
@@ -1429,7 +1613,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈaʊtlaɪn/",
     "pos": "n, vt",
     "definition": "n. 轮廓；大纲；概要；略图vt. 概述；略述；描画…轮廓",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 3246,
+    "word": "fortnight",
+    "phonetic": "/ˈfɔːrtnaɪt/",
+    "pos": "n",
+    "definition": "n. 两星期",
+    "level": "高中易错"
   },
   {
     "id": 3296,
@@ -1437,7 +1629,15 @@ window.CET4_WORDS = [
     "phonetic": "/əˈmeɪz/",
     "pos": "vt",
     "definition": "vt. 使吃惊",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 3299,
+    "word": "latter",
+    "phonetic": "/ˈlætər/",
+    "pos": "adj, n",
+    "definition": "adj. 后者的；近来的；后面的；较后的n. （Latter）（英、德、捷）拉特（人名）",
+    "level": "高中易错"
   },
   {
     "id": 3306,
@@ -1445,7 +1645,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈlɪbəreɪt/",
     "pos": "vt",
     "definition": "vt. 解放；放出；释放",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3341,
@@ -1453,7 +1653,7 @@ window.CET4_WORDS = [
     "phonetic": "/jɔːn/",
     "pos": "n",
     "definition": "v. 打哈欠；张得很开；（令人恐惧地）豁开n. 打哈欠；乏味的人（事物）",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3352,
@@ -1461,7 +1661,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɑːrbɪtreri/",
     "pos": "adj",
     "definition": "adj. [数] 任意的；武断的；专制的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3355,
@@ -1469,7 +1669,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌbenɪˈfɪʃl/",
     "pos": "adj",
     "definition": "adj. 有益的，有利的；可享利益的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3380,
@@ -1477,7 +1677,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈeɪkər/",
     "pos": "n",
     "definition": "n. 土地，地产；英亩",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3401,
@@ -1485,7 +1685,31 @@ window.CET4_WORDS = [
     "phonetic": "/rɪˈstrɪkt/",
     "pos": "vt",
     "definition": "vt. 限制；约束；限定",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 3462,
+    "word": "geometry",
+    "phonetic": "/dʒiˈɑːmətri/",
+    "pos": "n",
+    "definition": "n. 几何学几何结构",
+    "level": "高中易错"
+  },
+  {
+    "id": 3530,
+    "word": "tyre",
+    "phonetic": "/ˈtaɪər/",
+    "pos": "n",
+    "definition": "n. 轮胎，轮箍v. 装轮胎于……n. (Tyre) （美、英、加）泰尔（人名）",
+    "level": "高中易错"
+  },
+  {
+    "id": 3555,
+    "word": "theoretical",
+    "phonetic": "/ˌθiːəˈretɪkl/",
+    "pos": "adj",
+    "definition": "adj. 理论的；理论上的；假设的；推理的",
+    "level": "高中易错"
   },
   {
     "id": 3582,
@@ -1493,7 +1717,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsʌməri/",
     "pos": "n, adj",
     "definition": "n. 总结，概要adj. 总结性的；简略的，扼要的；（司法程序）即决的；简易判罪的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3585,
@@ -1501,7 +1725,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɪˈvæljueɪt/",
     "pos": "vt, vi",
     "definition": "vt. 评价；估价；求…的值vi. 评价；估价",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3599,
@@ -1509,7 +1733,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈliːtər/",
     "pos": "n",
     "definition": "n. [计量] 公升（容量单位）n. (Liter)人名；(英)利特",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3610,
@@ -1517,7 +1741,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌkærəktəˈrɪstɪk/",
     "pos": "adj, n",
     "definition": "adj. 典型的；特有的；表示特性的n. 特征；特性；特色",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3690,
@@ -1525,7 +1749,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɡler/",
     "pos": "n, adj",
     "definition": "v. 怒目而视，瞪眼看；发出刺眼的光n. 怒视，瞪眼；刺眼；耀眼的光；受公众注目；张扬；俗艳adj. 光滑的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3739,
@@ -1533,7 +1757,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈbædmɪntən/",
     "pos": "n",
     "definition": "n. 羽毛球",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3777,
@@ -1541,7 +1765,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈwestwərd/",
     "pos": "adj, adv, n",
     "definition": "adj. 向西的；西方的adv. 向西n. 西部；西方n. (Westward) （英、美）韦史特华尔德（人名）",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3783,
@@ -1549,7 +1773,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈfaɪbər/",
     "pos": "n",
     "definition": "n. 纤维；纤维制品",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3794,
@@ -1557,7 +1781,7 @@ window.CET4_WORDS = [
     "phonetic": "/rɪˈfjuːzl/",
     "pos": "n",
     "definition": "n. 拒绝；优先取舍权；推却；取舍权",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3832,
@@ -1565,7 +1789,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈfluːənt/",
     "pos": "adj",
     "definition": "adj. 流畅的，流利的；液态的；畅流的",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3833,
@@ -1573,7 +1797,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌkɑːnsərˈveɪʃn/",
     "pos": "n",
     "definition": "n. 保存，保持；保护",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3846,
@@ -1581,7 +1805,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˌʌndərˈteɪk/",
     "pos": "vt",
     "definition": "vt. 承担，保证；从事；同意；试图",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3872,
@@ -1589,7 +1813,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈʌpwərd/",
     "pos": "adj, adv",
     "definition": "adj. 向上的；上升的adv. 向上地；增涨地",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3879,
@@ -1597,7 +1821,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈerəpleɪn/",
     "pos": "n",
     "definition": "n. 飞机（等于airplane）",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 3889,
@@ -1605,7 +1829,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈʃɑːpkiːpər/",
     "pos": "n",
     "definition": "n. 店主，老板",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4029,
@@ -1613,7 +1837,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsentɪɡreɪd/",
     "pos": "adj, n",
     "definition": "adj. 摄氏温度的；百分度的n. 摄氏温标",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4061,
@@ -1621,7 +1845,23 @@ window.CET4_WORDS = [
     "phonetic": "/dɪˈkriːs, ˈdiːkriːs/",
     "pos": "n",
     "definition": "v. 减少，减小，降低n. 减少，减小；减少量；减少过程",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 4089,
+    "word": "incorrect",
+    "phonetic": "/ˌɪnkəˈrekt/",
+    "pos": "adj",
+    "definition": "adj. 错误的，不正确的；不适当的；不真实的",
+    "level": "高中易错"
+  },
+  {
+    "id": 4097,
+    "word": "multiply",
+    "phonetic": "/ˈmʌltɪplaɪ/",
+    "pos": "vt, vi, adv, adj",
+    "definition": "vt. 乘；使增加；使繁殖；使相乘vi. 乘；繁殖；增加adv. 多样地；复合地adj. 多层的；多样的",
+    "level": "高中易错"
   },
   {
     "id": 4103,
@@ -1629,7 +1869,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsentɪmiːtər/",
     "pos": "n",
     "definition": "n. 厘米；公分",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4143,
@@ -1637,7 +1877,7 @@ window.CET4_WORDS = [
     "phonetic": "/kwɪlt/",
     "pos": "n, vt, vi",
     "definition": "n. 被子；棉被vt. 东拼西凑地编；加软衬料后缝制vi. 缝被子",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4145,
@@ -1645,7 +1885,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈsiːmən/",
     "pos": "n",
     "definition": "n. 海员，水手；水兵n. (Seaman)人名；(英)西曼；(意、瑞典)塞亚曼",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4165,
@@ -1653,7 +1893,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɪˈlekt/",
     "pos": "vt",
     "definition": "vt.选举,推选v.选择,作出选择,选举,选举,选举",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4179,
@@ -1661,7 +1901,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˈɪntərvl/",
     "pos": "n",
     "definition": "n. 间隔；间距；幕间休息",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 4191,
+    "word": "abstract",
+    "phonetic": "/ˈæbstrækt/",
+    "pos": "adj, n",
+    "definition": "adj. 纯理论的；抽象的；抽象派的n. 摘要；抽象；抽象的概念；抽象派艺术作品v. 摘要；提取；抽象化；退出；转移；使心不在焉",
+    "level": "高中易错"
   },
   {
     "id": 4201,
@@ -1669,7 +1917,7 @@ window.CET4_WORDS = [
     "phonetic": "/əkˈseləreɪt/",
     "pos": "vt, vi",
     "definition": "vt. 使……加快；使……增速vi. 加速；促进；增加",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4232,
@@ -1677,7 +1925,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɪˈkwɪp/",
     "pos": "vt",
     "definition": "vt. 装备，配备",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4281,
@@ -1685,7 +1933,7 @@ window.CET4_WORDS = [
     "phonetic": "/ˈmaɪkroʊkəmpjuːtər/",
     "pos": "n",
     "definition": "n. 微电脑；[计] 微型计算机",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4303,
@@ -1693,7 +1941,15 @@ window.CET4_WORDS = [
     "phonetic": "/ˌæljəˈmɪniəm/",
     "pos": "n, adj",
     "definition": "n. 铝adj. 铝的",
-    "level": "高中易忘"
+    "level": "高中易错"
+  },
+  {
+    "id": 4354,
+    "word": "accuracy",
+    "phonetic": "/ˈækjərəsi/",
+    "pos": "n",
+    "definition": "n. [数] 精确度，准确性",
+    "level": "高中易错"
   },
   {
     "id": 4375,
@@ -1701,7 +1957,7 @@ window.CET4_WORDS = [
     "phonetic": "/ɪnˈlɑːrdʒ/",
     "pos": "vi, vt",
     "definition": "vi. 扩大；放大；详述vt. 扩大；使增大；扩展",
-    "level": "高中易忘"
+    "level": "高中易错"
   },
   {
     "id": 4390,
@@ -1709,6 +1965,6 @@ window.CET4_WORDS = [
     "phonetic": "/daɪˈvɜːrs/",
     "pos": "adj",
     "definition": "adj. 不同的，相异的；多种多样的，形形色色的",
-    "level": "高中易忘"
+    "level": "高中易错"
   }
 ];

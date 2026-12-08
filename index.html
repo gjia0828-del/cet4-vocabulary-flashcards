@@ -35,7 +35,7 @@
               <b id="countMedium">0</b>
             </button>
             <button class="mode-tab" type="button" data-mode="highschool" role="tab" aria-selected="false">
-              <span>高中易忘</span>
+              <span>高中易错</span>
               <b id="countHighschool">0</b>
             </button>
             <button class="mode-tab" type="button" data-mode="all" role="tab" aria-selected="false">
@@ -54,7 +54,16 @@
         <section id="studyPanel" class="study-panel" aria-label="单词练习">
           <div class="stage-meta">
             <span id="levelBadge" class="level-badge">高难</span>
-            <span id="progressText" class="progress-text">1 / 67</span>
+            <div class="stage-tools">
+              <button id="speakButton" class="speak-button" type="button" aria-label="播放当前单词发音">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9.5v5h3.3l4.2 3.4V6.1L7.3 9.5H4Z" />
+                  <path d="M15 8.3a5 5 0 0 1 0 7.4M17.8 5.6a8.7 8.7 0 0 1 0 12.8" />
+                </svg>
+                <span id="speakLabel">发音</span>
+              </button>
+              <span id="progressText" class="progress-text">1 / 67</span>
+            </div>
           </div>
 
           <div class="progress-track" aria-hidden="true">
@@ -110,6 +119,7 @@
         <footer class="keyboard-help" aria-label="键盘快捷键">
           <span><kbd>Space</kbd> 查看 / 下一个</span>
           <span><kbd>←</kbd><kbd>→</kbd> 切换单词</span>
+          <span><kbd>P</kbd> 播放发音</span>
           <span><kbd>R</kbd> 重新开始</span>
         </footer>
       </main>
